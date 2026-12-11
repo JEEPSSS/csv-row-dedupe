@@ -61,6 +61,13 @@ qualify, inspect their header widths and choose the format you expect.
 Exit status 0 means one candidate qualified, 1 means several or zero qualified,
 and 2 means the input could not be read or the arguments were invalid.
 
+## Reproduce a delimiter failure
+
+Run `python3 examples/delimiter-import/check.py` to see a synthetic import fail
+with semicolon, read the audit result, and import successfully with comma.
+The [demo and maintainer pilot](examples/delimiter-import/README.md) includes a
+semicolon export with decimal commas.
+
 ## License
 
 [MIT](LICENSE)
