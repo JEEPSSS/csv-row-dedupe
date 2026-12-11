@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-row-dedupe"
+version = "0.1.0"
+description = "Remove duplicate CSV rows by all fields or selected columns."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+csv-row-dedupe = "csv_row_dedupe:main"
+
+[tool.setuptools]
+py-modules = ["csv_row_dedupe"]
+
+[tool.setuptools.package-dir]
+"" = "src"
